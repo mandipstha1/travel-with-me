@@ -1,0 +1,114 @@
+<html>
+  <Head>
+    <title>
+      login page
+    </title>
+    <style>
+      input::placeholder{
+        color:blueviolet;
+        font-weight: bold;
+      }
+      .but{
+    background-color: blue;
+    color:white;
+    width:80PX;
+    FONT-FAMILY:Times;
+    font-weight: BOLD;
+    font-size: 14px;
+    transition:box-shadow 0.25555;
+    border-radius: 6px;
+    padding-top:2px;
+    padding-bottom:2px;
+    padding-left:0px;
+    padding-right:0px;
+      }
+      .but:hover{
+        background-color: rgb(62, 62, 212);
+      cursor:pointer;
+      }
+
+      .but:active{
+        background-color:rgb(188, 90, 90);
+        opacity:0.5;
+      }
+      .but1{
+        color:rgb(12, 12, 11);
+        border:10px;
+        border-radius:5px;
+        text-align: center;
+        background-color:white;
+        font-weight: bold;
+      }
+      .but2{
+        color:gold;
+        border:10px;
+        border-radius:5px;
+        text-align: center;
+        background-color: white;
+        font-weight: bold;
+
+      }
+      .red{
+        display: flex;
+        justify-content:center;
+        align-items: center;
+        
+
+      }
+      body{
+       background-image: url('nepal.jpg');  /* THIS is correct */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      
+      }
+      .move{
+        position:relative;
+        animation:slide 10s infinite alternate;
+      }
+      
+    @keyframes slide{
+      from {left:-1111px;}
+      to {left:300px;}
+    }
+    .move {
+  font-size: 40px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #38bdf8, #f59e0b, #ef4444);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+    </style>
+  </Head>
+  <P style="color: #38bdf8; font-weight:bold;" CLASS="MOVE" >
+    Namaste 🙏 Welcome to Mandip Travelers
+
+  </P>
+
+  <body style="background-color: rgb(117, 102, 102);"><h1>
+    <p class="mandip" STYLE="COLOR:gold; font-weight: BOLDER;">
+      
+
+      MANDIP TRAVELERS
+    </p><br></h1>
+    <div class="red"> 
+    <P >
+      <Span style="color:rgb(255, 255, 255); font-weight: bold; font-family:'Times New Roman', Times, serif;">EMAIL</Span><SPAN STYLE="padding-left: 50PX;"><input class="but1" type="text" placeholder ="USERNAME"><br></SPAN>
+      <Span style="color: white; font-family:'Times New Roman', Times, serif; font-weight:bold;">PASSWORD</Span><SPAN  STYLE="PADDING-LEFT:13PX;"><input class="but2" type="password" placeholder ="PASSWORD">
+      </SPAN>
+    <button  class="but">login</button>
+  </P></div><br><br>
+  <P style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-weight: bold; color:white">
+   Welcome to the official Mandip Travelers Staff Portal.<br>
+Only authorized team members are allowed to access travel guides, customer details, and company information.<br>
+Please log in with your username and password to continue.<br>
+  </P>
+
+  </body>
+</html>
